@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Qsm.QTools.Oracle", "Qsm.QTools.Oracle.csproj", "{74D16A16-C6B4-409F-BA6D-AC71D444BC71}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestOraTools", "..\TestOraTools\TestOraTools.csproj", "{B184E11B-2001-4DC8-9E4A-6E61187D3E44}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{74D16A16-C6B4-409F-BA6D-AC71D444BC71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74D16A16-C6B4-409F-BA6D-AC71D444BC71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74D16A16-C6B4-409F-BA6D-AC71D444BC71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74D16A16-C6B4-409F-BA6D-AC71D444BC71}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B184E11B-2001-4DC8-9E4A-6E61187D3E44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B184E11B-2001-4DC8-9E4A-6E61187D3E44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B184E11B-2001-4DC8-9E4A-6E61187D3E44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B184E11B-2001-4DC8-9E4A-6E61187D3E44}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BCF7A597-83D4-4580-AC93-E57343472D73}
+	EndGlobalSection
+EndGlobal
